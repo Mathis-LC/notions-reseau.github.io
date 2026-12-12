@@ -1,13 +1,13 @@
 <!DOCTYPE HTML> 
 <html lang="fr">
 	<head>
-		<meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
 
         <title>Site Notions Réseau</title>
 		
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
-		<link rel="stylesheet" type="text/css" href="./static/styles/style.css">
+		<link rel="stylesheet" href="./static/styles/style.css">
 
         <script src="./static/scripts/navbar.js" defer></script>
         <script src="./static/scripts/navbar-indicator.js" defer></script>       
@@ -37,54 +37,56 @@
             </nav>
         </header>
         <main class="section site-content mt-5">
-            <table>
-                <thead>
-                    <tr>
-                        <th>Classe</th>
-                        <th>IP décimale de début</th>
-                        <th>IP décimale de fin</th>
-                        <th>IP binaire de début</th>
-                        <th>IP binaire de fin</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>A</td>
-                        <td>0.0.0.0</td>
-                        <td>127.255.255.255</td>
-                        <td>0000 0000 . 0000 0000 . 0000 0000 . 0000 0000</td> 
-                        <td>0111 1111 . 1111 1111 . 1111 1111 . 1111 1111</td>
-                    </tr>
-                    <tr>
-                        <td>B</td>
-                        <td>128.0.0.0</td>
-                        <td>191.255.255.255</td>
-                        <td>1000 0000 . 0000 0000 . 0000 0000 . 0000 0000</td> 
-                        <td>1011 1111 . 1111 1111 . 1111 1111 . 1111 1111</td>
-                    </tr>
-                    <tr>
-                        <td>C</td>
-                        <td>192.0.0.0</td>
-                        <td>223.255.255.255</td>
-                        <td>1100 0000 . 0000 0000 . 0000 0000 . 0000 0000</td> 
-                        <td>1101 1111 . 1111 1111 . 1111 1111 . 1111 1111</td>
-                    </tr>
-                    <tr>
-                        <td>D</td>
-                        <td>224.0.0.0</td>
-                        <td>239.255.255.255</td>
-                        <td>1110 0000 . 0000 0000 . 0000 0000 . 0000 0000</td> 
-                        <td>1110 1111 . 1111 1111 . 1111 1111 . 1111 1111</td>
-                    </tr>
-                    <tr>
-                        <td>E</td>
-                        <td>240.0.0.0</td>
-                        <td>255.255.255.255</td>
-                        <td>1111 0000 . 0000 0000 . 0000 0000 . 0000 0000</td> 
-                        <td>1111 1111 . 1111 1111 . 1111 1111 . 1111 1111</td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Classe</th>
+                            <th>IP décimale de début</th>
+                            <th>IP décimale de fin</th>
+                            <th>IP binaire de début</th>
+                            <th>IP binaire de fin</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>A</td>
+                            <td>0.0.0.0</td>
+                            <td>127.255.255.255</td>
+                            <td>0000 0000 . 0000 0000 . 0000 0000 . 0000 0000</td> 
+                            <td>0111 1111 . 1111 1111 . 1111 1111 . 1111 1111</td>
+                        </tr>
+                        <tr>
+                            <td>B</td>
+                            <td>128.0.0.0</td>
+                            <td>191.255.255.255</td>
+                            <td>1000 0000 . 0000 0000 . 0000 0000 . 0000 0000</td> 
+                            <td>1011 1111 . 1111 1111 . 1111 1111 . 1111 1111</td>
+                        </tr>
+                        <tr>
+                            <td>C</td>
+                            <td>192.0.0.0</td>
+                            <td>223.255.255.255</td>
+                            <td>1100 0000 . 0000 0000 . 0000 0000 . 0000 0000</td> 
+                            <td>1101 1111 . 1111 1111 . 1111 1111 . 1111 1111</td>
+                        </tr>
+                        <tr>
+                            <td>D</td>
+                            <td>224.0.0.0</td>
+                            <td>239.255.255.255</td>
+                            <td>1110 0000 . 0000 0000 . 0000 0000 . 0000 0000</td> 
+                            <td>1110 1111 . 1111 1111 . 1111 1111 . 1111 1111</td>
+                        </tr>
+                        <tr>
+                            <td>E</td>
+                            <td>240.0.0.0</td>
+                            <td>255.255.255.255</td>
+                            <td>1111 0000 . 0000 0000 . 0000 0000 . 0000 0000</td> 
+                            <td>1111 1111 . 1111 1111 . 1111 1111 . 1111 1111</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </main>
     </body>
 </html>
