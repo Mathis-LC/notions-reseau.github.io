@@ -1,106 +1,106 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Site Notions Réseau</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
-    <link rel="stylesheet" href="./static/styles/style.css">
-    <script src="./static/scripts/navbar.js" defer></script>
-    <script src="./static/scripts/navbar-indicator.js" defer></script>
-</head>
-<body>
-    <header>
-        <nav class="navbar is-fixed-top is-dark" aria-label="main navigation">
-            <div class="navbar-brand">
-                <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
-                    <span aria-hidden="true"></span>
-                    <span aria-hidden="true"></span>
-                    <span aria-hidden="true"></span>
-                    <span aria-hidden="true"></span>
-                </a>
-            </div>
-            <div class="navbar-menu">
-                <div class="navbar-start">
-                    <a class="navbar-item has-text-weight-bold has-text-white" href="./index.html">Accueil</a>
-                    <a class="navbar-item has-text-weight-bold has-text-white" href="./cidr.html">CIDR</a>
-                    <a class="navbar-item has-text-weight-bold has-text-white" href="./wildcard_simple.html">Wildcard Simple</a>
-                    <a class="navbar-item has-text-weight-bold has-text-white" href="./wildcard_avance.html">Wildcard Avancé</a>
-                    <a class="navbar-item has-text-weight-bold has-text-white" href="./classes.html">Classes IP</a>
-                    <a class="navbar-item has-text-weight-bold has-text-white" href="./ip_prive.html">IP Privé</a>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Site Notions Réseau</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+        <link rel="stylesheet" href="./static/styles/style.css">
+        <script src="./static/scripts/navbar.js" defer></script>
+        <script src="./static/scripts/navbar-indicator.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <nav class="navbar is-fixed-top is-dark" aria-label="main navigation">
+                <div class="navbar-brand">
+                    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+                        <span aria-hidden="true"></span>
+                        <span aria-hidden="true"></span>
+                        <span aria-hidden="true"></span>
+                        <span aria-hidden="true"></span>
+                    </a>
                 </div>
+                <div class="navbar-menu">
+                    <div class="navbar-start">
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./index.html">Accueil</a>
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./cidr.html">CIDR</a>
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./wildcard_simple.html">Wildcard Simple</a>
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./wildcard_avance.html">Wildcard Avancé</a>
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./classes.html">Classes IP</a>
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./ip_prive.html">IP Privé</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main class="section site-content mt-5">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Masque Décimal</th>
+                            <th>Masque Binaire</th>
+                            <th>Wildcard Décimal</th>
+                            <th>Wildcard Binaire</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>255</td>
+                            <td>1111 1111</td>
+                            <td>0</td>
+                            <td>0000 0000</td>
+                        </tr>
+                        <tr>
+                            <td>254</td>
+                            <td>1111 1110</td>
+                            <td>1</td>
+                            <td>0000 0001</td>
+                        </tr>
+                        <tr>
+                            <td>252</td>
+                            <td>1111 1100</td>
+                            <td>3</td>
+                            <td>0000 0011</td>
+                        </tr>
+                        <tr>
+                            <td>248</td>
+                            <td>1111 1000</td>
+                            <td>7</td>
+                            <td>0000 0111</td>
+                        </tr>
+                        <tr>
+                            <td>240</td>
+                            <td>1111 0000</td>
+                            <td>15</td>
+                            <td>0000 1111</td>
+                        </tr>
+                        <tr>
+                            <td>224</td>
+                            <td>1110 0000</td>
+                            <td>31</td>
+                            <td>0001 1111</td>
+                        </tr>
+                        <tr>
+                            <td>192</td>
+                            <td>1100 0000</td>
+                            <td>63</td>
+                            <td>0011 1111</td>
+                        </tr>
+                        <tr>
+                            <td>128</td>
+                            <td>1000 0000</td>
+                            <td>127</td>
+                            <td>0111 1111</td>
+                        </tr>
+                        <tr>
+                            <td>0</td>
+                            <td>0000 0000</td>
+                            <td>255</td>
+                            <td>1111 1111</td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
-        </nav>
-    </header>
-    <main class="section site-content mt-5">
-        <div class="table-container">
-            <table>
-                <thead>
-                    <tr>
-                        <th>Masque Décimal</th>
-                        <th>Masque Binaire</th>
-                        <th>Wildcard Décimal</th>
-                        <th>Wildcard Binaire</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>255</td>
-                        <td>1111 1111</td>
-                        <td>0</td>
-                        <td>0000 0000</td>
-                    </tr>
-                    <tr>
-                        <td>254</td>
-                        <td>1111 1110</td>
-                        <td>1</td>
-                        <td>0000 0001</td>
-                    </tr>
-                    <tr>
-                        <td>252</td>
-                        <td>1111 1100</td>
-                        <td>3</td>
-                        <td>0000 0011</td>
-                    </tr>
-                    <tr>
-                        <td>248</td>
-                        <td>1111 1000</td>
-                        <td>7</td>
-                        <td>0000 0111</td>
-                    </tr>
-                    <tr>
-                        <td>240</td>
-                        <td>1111 0000</td>
-                        <td>15</td>
-                        <td>0000 1111</td>
-                    </tr>
-                    <tr>
-                        <td>224</td>
-                        <td>1110 0000</td>
-                        <td>31</td>
-                        <td>0001 1111</td>
-                    </tr>
-                    <tr>
-                        <td>192</td>
-                        <td>1100 0000</td>
-                        <td>63</td>
-                        <td>0011 1111</td>
-                    </tr>
-                    <tr>
-                        <td>128</td>
-                        <td>1000 0000</td>
-                        <td>127</td>
-                        <td>0111 1111</td>
-                    </tr>
-                    <tr>
-                        <td>0</td>
-                        <td>0000 0000</td>
-                        <td>255</td>
-                        <td>1111 1111</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-    </main>
-</body>
+        </main>
+    </body>
 </html>

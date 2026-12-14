@@ -1,94 +1,94 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Site Notions Réseau</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
-    <link rel="stylesheet" href="./static/styles/style.css">
-    <script src="./static/scripts/navbar.js" defer></script>
-    <script src="./static/scripts/navbar-indicator.js" defer></script>
-</head>
-<body>
-    <header>
-        <nav class="navbar is-fixed-top is-dark" aria-label="main navigation">
-            <div class="navbar-brand">
-                <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
-                    <span aria-hidden="true"></span>
-                    <span aria-hidden="true"></span>
-                    <span aria-hidden="true"></span>
-                    <span aria-hidden="true"></span>
-                </a>
-            </div>
-            <div class="navbar-menu">
-                <div class="navbar-start">
-                    <a class="navbar-item has-text-weight-bold has-text-white" href="./index.html">Accueil</a>
-                    <a class="navbar-item has-text-weight-bold has-text-white" href="./cidr.html">CIDR</a>
-                    <a class="navbar-item has-text-weight-bold has-text-white" href="./wildcard_simple.html">Wildcard Simple</a>
-                    <a class="navbar-item has-text-weight-bold has-text-white" href="./wildcard_avance.html">Wildcard Avancé</a>
-                    <a class="navbar-item has-text-weight-bold has-text-white" href="./classes.html">Classes IP</a>
-                    <a class="navbar-item has-text-weight-bold has-text-white" href="./ip_prive.html">IP Privé</a>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Site Notions Réseau</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+        <link rel="stylesheet" href="./static/styles/style.css">
+        <script src="./static/scripts/navbar.js" defer></script>
+        <script src="./static/scripts/navbar-indicator.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <nav class="navbar is-fixed-top is-dark" aria-label="main navigation">
+                <div class="navbar-brand">
+                    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+                        <span aria-hidden="true"></span>
+                        <span aria-hidden="true"></span>
+                        <span aria-hidden="true"></span>
+                        <span aria-hidden="true"></span>
+                    </a>
                 </div>
+                <div class="navbar-menu">
+                    <div class="navbar-start">
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./index.html">Accueil</a>
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./cidr.html">CIDR</a>
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./wildcard_simple.html">Wildcard Simple</a>
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./wildcard_avance.html">Wildcard Avancé</a>
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./classes.html">Classes IP</a>
+                        <a class="navbar-item has-text-weight-bold has-text-white" href="./ip_prive.html">IP Privé</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main class="section site-content mt-5">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Description</th>
+                            <th>IP de début</th>
+                            <th>IP de fin</th>
+                            <th>CIDR</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Classe A</td>
+                            <td>10.0.0.0</td>
+                            <td>10.255.255.255</td>
+                            <td>10.0.0.0/8</td>
+                        </tr>
+                        <tr>
+                            <td>Classe A (<abbr title="Carrier-grade NAT">CGN</abbr>)</td>
+                            <td>100.64.0.0</td>
+                            <td>100.127.255.255</td>
+                            <td>100.64.0.0/10</td>
+                        </tr>
+                        <tr>
+                            <td>Classe A (Loopback)</td>
+                            <td>127.0.0.0</td>
+                            <td>127.255.255.255</td>
+                            <td>127.0.0.0/8</td>
+                        </tr>
+                        <tr>
+                            <td>Classe B (<abbr title="Automatic Private Internet Protocol Addressing">APIPA</abbr>)</td>
+                            <td>169.254.0.0</td>
+                            <td>169.254.255.255</td>
+                            <td>169.254.0.0/16</td>
+                        </tr>
+                        <tr>
+                            <td>Classe B</td>
+                            <td>172.16.0.0</td>
+                            <td>172.31.255.255</td>
+                            <td>172.16.0.0/12</td>
+                        </tr>
+                        <tr>
+                            <td>Classe C</td>
+                            <td>192.168.0.0</td>
+                            <td>192.168.255.255</td>
+                            <td>192.168.0.0/16</td>
+                        </tr>
+                        <tr>
+                            <td>Classe D (Multicast)</td>
+                            <td>224.0.0.0</td>
+                            <td>239.255.255.255</td>
+                            <td>224.0.0.0/4</td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
-        </nav>
-    </header>
-    <main class="section site-content mt-5">
-        <div class="table-container">
-            <table>
-                <thead>
-                    <tr>
-                        <th>Description</th>
-                        <th>IP de début</th>
-                        <th>IP de fin</th>
-                        <th>CIDR</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Classe A</td>
-                        <td>10.0.0.0</td>
-                        <td>10.255.255.255</td>
-                        <td>10.0.0.0/8</td>
-                    </tr>
-                    <tr>
-                        <td>Classe A (<abbr title="Carrier-grade NAT">CGN</abbr>)</td>
-                        <td>100.64.0.0</td>
-                        <td>100.127.255.255</td>
-                        <td>100.64.0.0/10</td>
-                    </tr>
-                    <tr>
-                        <td>Classe A (Loopback)</td>
-                        <td>127.0.0.0</td>
-                        <td>127.255.255.255</td>
-                        <td>127.0.0.0/8</td>
-                    </tr>
-                    <tr>
-                        <td>Classe B (<abbr title="Automatic Private Internet Protocol Addressing">APIPA</abbr>)</td>
-                        <td>169.254.0.0</td>
-                        <td>169.254.255.255</td>
-                        <td>169.254.0.0/16</td>
-                    </tr>
-                    <tr>
-                        <td>Classe B</td>
-                        <td>172.16.0.0</td>
-                        <td>172.31.255.255</td>
-                        <td>172.16.0.0/12</td>
-                    </tr>
-                    <tr>
-                        <td>Classe C</td>
-                        <td>192.168.0.0</td>
-                        <td>192.168.255.255</td>
-                        <td>192.168.0.0/16</td>
-                    </tr>
-                    <tr>
-                        <td>Classe D (Multicast)</td>
-                        <td>224.0.0.0</td>
-                        <td>239.255.255.255</td>
-                        <td>224.0.0.0/4</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-    </main>
-</body>
+        </main>
+    </body>
 </html>
